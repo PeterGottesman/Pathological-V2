@@ -25,7 +25,6 @@ void RequestController::getStatus(const HttpRequestPtr &req, std::function<void(
     callback(resp);
 }
 
-// (#86): Stub for now
 void RequestController::listRenders(const HttpRequestPtr &req,
                                     std::function<void(const HttpResponsePtr &)> &&callback) {
     Json::Value jobs(Json::arrayValue);
@@ -84,7 +83,6 @@ void RequestController::createRenderRequest(const HttpRequestPtr &req,
     }
 }
 
-// This API endpoint is a stub, currently it only returns a dummy response to the frontend.
 void RequestController::uploadSceneFile(const HttpRequestPtr &req,
                                         std::function<void(const HttpResponsePtr &)> &&callback) {
     try {
